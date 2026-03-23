@@ -1,0 +1,24 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>龟速雨景俄罗斯方块</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="scene" aria-label="龟速俄罗斯方块场景">
+    <canvas id="rainLayer" aria-hidden="true"></canvas>
+    <canvas id="gameLayer" aria-label="俄罗斯方块游戏画面"></canvas>
+
+    <button id="unlockBtn" class="unlock" type="button">点击启用音乐与语音</button>
+
+    <audio id="bgm" preload="auto" loop playsinline>
+      <source src="./assets/ambient.mp3" type="audio/mpeg" />
+      <source src="../ambient.mp3" type="audio/mpeg" />
+    </audio>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
